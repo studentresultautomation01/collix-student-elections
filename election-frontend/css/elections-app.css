@@ -1,0 +1,18 @@
+/* Collix Elections — small additions on top of the shared Collix styles */
+.el-login { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #061B5C 0%, #3B1E8F 60%, #5B2BC4 100%); }
+.el-login .cx-panel { width: 100%; max-width: 460px; padding: 24px 16px; background: transparent; }
+.el-login .cx-card { width: 100%; }
+.el-login-logo { height: 46px; width: auto; display: block; margin: 0 auto 10px; }
+.el-login-sub { margin: 4px 0 0; color: var(--text-secondary, #64748b); font-size: 13px; text-align: center; }
+.el-login .el-note { margin: 0 0 12px; }
+.el-md { max-width: 640px; }
+.el-md-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.el-md-head .badge { margin-left: auto; }
+.el-md-avatar { width: 52px; height: 52px; font-size: 18px; }
+.el-md-name { font-size: 18px; font-weight: 700; }
+.el-md-row { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border-color, #e5e7eb); }
+.el-md-k { width: 160px; color: var(--text-secondary, #64748b); font-size: 13px; }
+.el-md-v { font-weight: 600; }
+.el-md-note { font-size: 12.5px; margin: 14px 0 10px; }
+@media (max-width: 560px) { .el-md-row { flex-direction: column; gap: 2px; } .el-md-k { width: auto; } }
+.el-login .cx-row .cx-help { margin: 0; font-size: 12.5px; }
